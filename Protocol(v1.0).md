@@ -77,7 +77,7 @@ Key | Type | Description
 {
     "cmd": "dc",
     "version": {
-        "major": 2,
+        "major": 1,
         "minor": 0
     },
     "game_id": "RRRRRRRR-RRRR-4RRR-rRRR-RRRRRRRRRRRR",
