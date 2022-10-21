@@ -9,6 +9,6 @@
 DigitalCurling3 は次の要素で構成されています．
 
 - ライブラリ ([リファレンスマニュアル]() | [リポジトリ]())
-- 対戦サーバー ([マニュアル]() | [リポジトリ]())
-- GUI ([マニュアル]() | [リポジトリ]())
+- 対戦サーバー ([マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/Server) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-Server))
+- GUI ([マニュアル]() | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-GUI))
 
