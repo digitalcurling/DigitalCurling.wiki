@@ -15,7 +15,7 @@
 1. [コマンドライン引数](#コマンドライン引数)を読み込む
 2. [コンフィグファイル](#コンフィグ)を読み込む
 3. コンフィグをもとにTCP/IPサーバーを構築
-4. 対戦 (通信の流れは[通信プロトコル](protocol.md)参照)
+4. 対戦 (通信の流れは[通信プロトコル](https://github.com/digitalcurling/DigitalCurling3/wiki/Protocol)参照)
 
 また，対戦の内容は[対戦ログ](#対戦ログ)として書き出されます．
 
@@ -50,10 +50,10 @@ $ digitalcurling3__server --config path-to-config-file.json
 サーバーが起動時に読み込む設定ファイルです．
 大会で使用するレギュレーションについては[レギュレーション]()を参照ください．
 
-- [コンフィグ仕様(v1.0)]()
+- [コンフィグ仕様(v1.0)](https://github.com/digitalcurling/DigitalCurling3/wiki/ServerConfig(v1.0))
 
 ## 対戦ログ
 
 対戦時にサーバーが出力するログファイルです．
 
-- [対戦ログ仕様(v1.0)]()
+- [対戦ログ仕様(v1.0)](https://github.com/digitalcurling/DigitalCurling3/wiki/ServerLog(v1.0))
