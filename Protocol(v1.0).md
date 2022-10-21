@@ -54,7 +54,7 @@ while true:  # ターン毎にループします(相手のターンも含みま�
 実際のメッセージは下記のようになります(下記はメッセージ`dc`の例)．メッセージの最後には改行文字が付きます．
 
 ```jsonc
-{"cmd":"dc","version":{"major":2,"minor":0},"game_id":"RRRRRRRR-RRRR-4RRR-rRRR-RRRRRRRRRRRR","date_time":"2022-03-11T13:58:57+09:00"}
+{"cmd":"dc","version":{"major":1,"minor":0},"game_id":"RRRRRRRR-RRRR-4RRR-rRRR-RRRRRRRRRRRR","date_time":"2022-03-11T13:58:57+09:00"}
 ```
 
 ## 各メッセージの詳細
