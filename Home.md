@@ -2,7 +2,7 @@
 
 デジタルカーリングはカーリングをシミュレートし，カーリングAI開発を行うためのシステムです．
 
-カーリングAIの開発については[カーリングAIの開発方法]()を参照ください．
+カーリングAIの開発については[カーリングAIの開発方法](https://github.com/digitalcurling/DigitalCurling3/wiki/CreateAI)を参照ください．
 
 ## DigitalCurling3 の構成
 
