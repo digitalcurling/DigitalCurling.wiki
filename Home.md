@@ -8,7 +8,7 @@
 
 DigitalCurling3 は次の要素で構成されています．
 
-- ライブラリ ([リファレンスマニュアル](https://digitalcurling.github.io/DigitalCurling3/) | [リポジトリ]())
+- ライブラリ ([リファレンスマニュアル](https://digitalcurling.github.io/DigitalCurling3/) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3))
   - カーリングシミュレーションを行うライブラリです．
 - 対戦サーバー ([マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/Server) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-Server))
   - 思考エンジンどうしの対戦をホストする対戦サーバーです．
