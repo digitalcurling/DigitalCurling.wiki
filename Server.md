@@ -36,13 +36,13 @@ Option | Description
 ↓コマンドライン引数無しで実行すると，コンフィグファイルとして `./config.json` が読み込まれます．
 
 ```
-$ digitalcurling3__server
+$ digitalcurling3_server
 ```
 
 ↓コンフィグファイルを指定して実行
 
 ```
-$ digitalcurling3__server --config path-to-config-file.json
+$ digitalcurling3_server --config path-to-config-file.json
 ```
 
 ## コンフィグ
