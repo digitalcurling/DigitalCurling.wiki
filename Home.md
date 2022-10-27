@@ -2,17 +2,18 @@
 
 デジタルカーリングはカーリングをシミュレートし，カーリングAI開発を行うためのシステムです．
 
-カーリングAIの開発については[カーリングAIの開発方法](https://github.com/digitalcurling/DigitalCurling3/wiki/CreateAI)を参照ください．
-
-## DigitalCurling3 の構成
-
-DigitalCurling3 は次の要素で構成されています．
-
 - ライブラリ ([リファレンスマニュアル](https://digitalcurling.github.io/DigitalCurling3/) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3))
   - カーリングシミュレーションを行うライブラリです．
-- 対戦サーバー ([マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/Server) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-Server))
+- 対戦サーバー ([マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/%E5%AF%BE%E6%88%A6%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-Server))
   - 思考エンジンどうしの対戦をホストする対戦サーバーです．
-  - [通信プロトコル](https://github.com/digitalcurling/DigitalCurling3/wiki/Protocol)に従って通信します．
-- GUI ([マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/GUI) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-GUI))
+  - [通信プロトコル](https://github.com/digitalcurling/DigitalCurling3/wiki/%E9%80%9A%E4%BF%A1%E3%83%97%E3%83%AD%E3%83%88%E3%82%B3%E3%83%AB)に従って通信します．
+- GUI ([マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/GUI%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB) | [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-GUI))
   - デジタルカーリングのGUIです．対戦ログを見やすい形で再生することができます．
+
+
+# カーリング思考エンジンの開発
+
+[思考エンジンの開発方法](https://github.com/digitalcurling/DigitalCurling3/wiki/%E6%80%9D%E8%80%83%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%81%AE%E9%96%8B%E7%99%BA%E6%96%B9%E6%B3%95)を参照ください．
+
+
 
