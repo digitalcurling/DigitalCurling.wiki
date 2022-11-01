@@ -8,7 +8,7 @@
 
 ## ダウンロード
 
-工事中
+[リリースページ](https://github.com/digitalcurling/DigitalCurling3-GUI/releases)からダウンロードしてください．
 
 ソースコードは[リポジトリDigitalCurling-GUI](https://github.com/digitalcurling/DigitalCurling3-GUI)から参照できます．
 
