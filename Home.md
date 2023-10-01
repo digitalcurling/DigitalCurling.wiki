@@ -27,16 +27,15 @@ DigitalCurling3システムに対応したGUIです．対戦ログを見やす�
 - [マニュアル](https://github.com/digitalcurling/DigitalCurling3/wiki/GUI%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-GUI)
 
-## 対戦クライアントのテンプレート
+## 対戦クライアント
 
-対戦クライアントを作成する際のひな形となるプログラムです．
+対戦クライアントを作成する際のひな形となるテンプレートです．
 
-- [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-SimpleClient)
+### C++
 
-## 対戦クライアントのサンプルプログラム
+- [テンプレート](https://github.com/digitalcurling/DigitalCurling3-SimpleClient)
+- [実装例](https://github.com/digitalcurling/DigitalCurling3-ClientExamples)
 
-対戦クライアントの実装例を紹介しています．
+### Python
 
-- [リポジトリ](https://github.com/digitalcurling/DigitalCurling3-ClientExamples)
-
-
+- [テンプレート](https://github.com/kawamlab/DC3-python)
